@@ -1,0 +1,27 @@
+{
+  "name": "product-catalog-backend",
+  "version": "1.0.0",
+  "description": "Fastify API server for the product catalog",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "db:push": "drizzle-kit push",
+    "db:studio": "drizzle-kit studio",
+    "db:seed": "node src/scripts/db.js seed",
+    "db:clear": "node src/scripts/db.js clear",
+    "db:addmore": "node src/scripts/db.js addmore",
+    "db:generate": "drizzle-kit generate"
+  },
+  "dependencies": {
+    "@fastify/cors": "^10.0.2",
+    "dotenv": "^16.4.7",
+    "drizzle-orm": "^0.41.0",
+    "fastify": "^5.3.3",
+    "pg": "^8.14.1",
+    "pino-pretty": "^13.0.0"
+  },
+  "devDependencies": {
+    "drizzle-kit": "^0.30.4"
+  }
+}
